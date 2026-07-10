@@ -62,8 +62,9 @@ Copy-Item .env.example .env
 Edita `backend_runner/.env`:
 
 ```env
-DATABASE_URL=postgresql+asyncpg://USUARIO:CONTRASENA@HOST:5432/NOMBRE_BASE_DATOS
-TOOL_REGISTRY_URL=http://tool_registry:8003
+DATABASE_URL=postgresql+asyncpg://postgres.ucsspxcvdqlirvhxuzce:jvP2vFJvgKKygcUJ@aws-1-sa-east-1.pooler.supabase.com:5432/postgres?ssl=require
+REDIS_URL=redis://redis:6379
+TOOL_REGISTRY_URL=http://tool_registry:8003/
 ```
 
 Ejemplo de formato:
@@ -327,14 +328,18 @@ Copy-Item .env.example .env
 Edita `frontend/.env`:
 
 ```env
-VITE_FIREBASE_API_KEY=TU_API_KEY
-VITE_FIREBASE_AUTH_DOMAIN=TU_PROYECTO.firebaseapp.com
-VITE_FIREBASE_PROJECT_ID=TU_PROYECTO
-VITE_FIREBASE_STORAGE_BUCKET=TU_PROYECTO.firebasestorage.app
-VITE_FIREBASE_MESSAGING_SENDER_ID=TU_SENDER_ID
-VITE_FIREBASE_APP_ID=TU_APP_ID
+Configuración real del frontend DANI-ETH
+Este archivo NO se sube a git (está en .gitignore)
+--- Firebase ---
+VITE_FIREBASE_API_KEY=AIzaSyBIqoLNdYs2LifveuFBQOla6Qiu2dSYwpc
+VITE_FIREBASE_AUTH_DOMAIN=gestion-f83ec.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=gestion-f83ec
+VITE_FIREBASE_STORAGE_BUCKET=gestion-f83ec.firebasestorage.app
+VITE_FIREBASE_MESSAGING_SENDER_ID=1080848023191
+VITE_FIREBASE_APP_ID=1:1080848023191:web:e682df10221026eeabb3d2
 
-VITE_API_URL=http://localhost:8002
+--- Backend API ---
+VITE_API_URL=http://localhost:8002/
 ```
 
 Es importante utilizar el puerto `8002`, porque corresponde al API Gateway publicado por Docker Compose.
