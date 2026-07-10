@@ -64,7 +64,7 @@ Edita `backend_runner/.env`:
 ```env
 DATABASE_URL=postgresql+asyncpg://postgres.ucsspxcvdqlirvhxuzce:jvP2vFJvgKKygcUJ@aws-1-sa-east-1.pooler.supabase.com:5432/postgres?ssl=require
 REDIS_URL=redis://redis:6379
-TOOL_REGISTRY_URL=http://tool_registry:8003/
+TOOL_REGISTRY_URL=http://tool_registry:8003
 ```
 
 Ejemplo de formato:
