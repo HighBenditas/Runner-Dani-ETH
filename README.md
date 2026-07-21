@@ -74,7 +74,6 @@ DATABASE_URL=postgresql+asyncpg://postgres:password@host:5432/postgres
 TOOL_REGISTRY_URL=http://tool_registry:8003
 ```
 
-No subas el archivo `.env` al repositorio.
 
 ---
 
